@@ -60,4 +60,4 @@ Close-UdapSession $s
 
 ## Credits and licence
 
-A port of [Net::UDAP](https://github.com/robinbowes/net-udap) 1.1.0, Copyright (c) 2008 Robin Bowes. Licensed under the GNU General Public License, version 3 or later.
+A port of [Net::UDAP](https://github.com/robinbowes/net-udap) 1.1.0, Copyright (c) 2008 Robin Bowes. Licensed under the GNU General Public License, version 3 or later. See [LICENSE](LICENSE).
